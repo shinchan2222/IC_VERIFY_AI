@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+
+# Database & static uploads (optional)
+*.db
+backend/static/uploads/*
+!backend/static/uploads/.gitkeep
+
+# Environment & Logs
+.env
+*.local
+*.log
+.DS_Store
+.vscode/
+.idea/
